@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<NotepadPlus>
+    <functionList>
+        <parser
+            displayName="Obsidian Fault Script"
+            id="ofs_syntax"
+            commentExpr="(?s:/\*.*?\*/)|(?m-s://.*?$)"
+        >
+            <classRange
+                mainExpr="(?s)(?:monolith|impl|inlay|namespace|grotto)\s+[A-Za-z_][A-Za-z0-9_]*(?:\s*\([^)]*\))?\s*\{"
+                openSymbole="\{"
+                closeSymbole="\}"
+            >
+                <className>
+                    <nameExpr expr="(?:monolith|impl|inlay|namespace|grotto)\s+\K[A-Za-z_][A-Za-z0-9_]*" />
+                </className>
+                <function
+                    mainExpr="(?:(?:fracture|abyss)\s+)?(?:vein|core)\s+[A-Za-z_][A-Za-z0-9_]*\s*\([^)]*\)"
+                >
+                    <functionName>
+                        <funcNameExpr expr="(?:vein|core)\s+\K[A-Za-z_][A-Za-z0-9_]*" />
+                    </functionName>
+                </function>
+            </classRange>
+            <function
+                mainExpr="(?:(?:fracture|abyss)\s+)?(?:vein|core)\s+[A-Za-z_][A-Za-z0-9_]*\s*\([^)]*\)"
+            >
+                <functionName>
+                    <nameExpr expr="(?:vein|core)\s+\K[A-Za-z_][A-Za-z0-9_]*" />
+                </functionName>
+            </function>
+        </parser>
+    </functionList>
+</NotepadPlus>

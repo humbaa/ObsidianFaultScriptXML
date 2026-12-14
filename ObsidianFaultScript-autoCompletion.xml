@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<NotepadPlus>
+    <AutoComplete language="Obsidian Fault Script">
+        <Environment ignoreCase="no" startFunc="(" stopFunc=")" paramSeparator="," terminal=";" additionalWordChar="._#$" />
+        <KeyWord name="#attach" />
+        <KeyWord name="$attach" />
+        <KeyWord name="abi" />
+        <KeyWord name="abyss" />
+        <KeyWord name="anchor" />
+        <KeyWord name="Array" />
+        <KeyWord name="as" />
+        <KeyWord name="assay" />
+        <KeyWord name="attach" />
+        <KeyWord name="audio.backend" func="yes">
+            <Overload retVal="obsidian">
+            </Overload>
+        </KeyWord>
+        <KeyWord name="audio.close" func="yes">
+            <Overload retVal="void">
+            </Overload>
+        </KeyWord>
+        <KeyWord name="audio.open" func="yes">
+            <Overload retVal="bool">
+            </Overload>
+        </KeyWord>
+        <KeyWord name="audio.pause" func="yes">
+            <Overload retVal="void">
+            </Overload>
+        </KeyWord>
+        <KeyWord name="audio.play" func="yes">
+            <Overload retVal="void">
+                <Param name="ch: stone" />
+                <Param name="s: stone" />
+                <Param name="loop: bool" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="audio.playing" func="yes">
+            <Overload retVal="bool">
+                <Param name="ch: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="audio.pump" func="yes">
+            <Overload retVal="void">
+            </Overload>
+        </KeyWord>
+        <KeyWord name="audio.resume" func="yes">
+            <Overload retVal="void">
+            </Overload>
+        </KeyWord>
+        <KeyWord name="audio.set_master" func="yes">
+            <Overload retVal="void">
+                <Param name="pct: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="audio.set_volume" func="yes">
+            <Overload retVal="void">
+                <Param name="ch: stone" />
+                <Param name="pct: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="audio.stop" func="yes">
+            <Overload retVal="void">
+                <Param name="ch: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="basalt" />
+        <KeyWord name="bast" />
+        <KeyWord name="bearing" />
+        <KeyWord name="bedrock" />
+        <KeyWord name="bind" />
+        <KeyWord name="bool" />
+        <KeyWord name="break" />
+        <KeyWord name="canvas.create" />
+        <KeyWord name="canvas.destroy" />
+        <KeyWord name="canvas.draw_text" />
+        <KeyWord name="canvas.fill_rect" />
+        <KeyWord name="caprock" />
+        <KeyWord name="case" />
+        <KeyWord name="catch" />
+        <KeyWord name="claim" />
+        <KeyWord name="Clasp" />
+        <KeyWord name="Conduit" />
+        <KeyWord name="const" />
+        <KeyWord name="continue" />
+        <KeyWord name="core" />
+        <KeyWord name="crystal" />
+        <KeyWord name="cycle" />
+        <KeyWord name="default" />
+        <KeyWord name="dull" />
+        <KeyWord name="echo" func="yes">
+            <Overload retVal="void">
+                <Param name="args...: any" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="else" />
+        <KeyWord name="erode" />
+        <KeyWord name="extern" />
+        <KeyWord name="f32" />
+        <KeyWord name="false" />
+        <KeyWord name="fault_addr" func="yes">
+            <Overload retVal="stone">
+                <Param name="nome: vein" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="fault_atomic_add" func="yes">
+            <Overload retVal="stone">
+                <Param name="p: *stone" />
+                <Param name="v: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="fault_atomic_cas" func="yes">
+            <Overload retVal="bool">
+                <Param name="p: *stone" />
+                <Param name="esperado: stone" />
+                <Param name="novo: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="fault_atomic_load" func="yes">
+            <Overload retVal="stone">
+                <Param name="p: *stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="fault_atomic_store" func="yes">
+            <Overload retVal="void">
+                <Param name="p: *stone" />
+                <Param name="v: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="fault_call" func="yes">
+            <Overload retVal="stone">
+                <Param name="endereco: stone" />
+                <Param name="args...: any" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="fault_memcpy" func="yes">
+            <Overload retVal="void">
+                <Param name="dst: *u8" />
+                <Param name="src: *u8" />
+                <Param name="len: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="fault_memset" func="yes">
+            <Overload retVal="void">
+                <Param name="dst: *u8" />
+                <Param name="val: u8" />
+                <Param name="len: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="fault_step" func="yes">
+            <Overload retVal="*T">
+                <Param name="p: *T" />
+                <Param name="n: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="flux" />
+        <KeyWord name="fog" />
+        <KeyWord name="forge" />
+        <KeyWord name="fractal" />
+        <KeyWord name="fracture" />
+        <KeyWord name="geode" />
+        <KeyWord name="glyph" />
+        <KeyWord name="grain" />
+        <KeyWord name="grotto" />
+        <KeyWord name="http.extract_body" func="yes">
+            <Overload retVal="obsidian">
+                <Param name="response_text: obsidian" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="http.get" func="yes">
+            <Overload retVal="HttpResponse">
+                <Param name="ip: obsidian" />
+                <Param name="port: stone" />
+                <Param name="host: obsidian" />
+                <Param name="path: obsidian" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="i32" />
+        <KeyWord name="i8" />
+        <KeyWord name="if" />
+        <KeyWord name="impl" />
+        <KeyWord name="in" />
+        <KeyWord name="ingot" />
+        <KeyWord name="inlay" />
+        <KeyWord name="intent" />
+        <KeyWord name="layout" />
+        <KeyWord name="Map" />
+        <KeyWord name="match" />
+        <KeyWord name="mine" />
+        <KeyWord name="mineral" />
+        <KeyWord name="molten" />
+        <KeyWord name="monolith" />
+        <KeyWord name="namespace" />
+        <KeyWord name="null" />
+        <KeyWord name="obsidian" />
+        <KeyWord name="ofs_alloc" func="yes">
+            <Overload retVal="*stone">
+                <Param name="size: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_array_get" func="yes">
+            <Overload retVal="T">
+                <Param name="arr: Array&lt;T&gt;" />
+                <Param name="idx: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_array_len" func="yes">
+            <Overload retVal="stone">
+                <Param name="arr: Array&lt;T&gt;" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_array_pop" func="yes">
+            <Overload retVal="T">
+                <Param name="arr: Array&lt;T&gt;" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_array_push" func="yes">
+            <Overload retVal="void">
+                <Param name="arr: Array&lt;T&gt;" />
+                <Param name="val: T" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_array_set" func="yes">
+            <Overload retVal="void">
+                <Param name="arr: Array&lt;T&gt;" />
+                <Param name="idx: stone" />
+                <Param name="val: T" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_crystal_to_obsidian" func="yes">
+            <Overload retVal="obsidian">
+                <Param name="val: crystal" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_free" func="yes">
+            <Overload retVal="void">
+                <Param name="ptr: *stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_obsidian_to_crystal" func="yes">
+            <Overload retVal="crystal">
+                <Param name="s: obsidian" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_stone_to_obsidian" func="yes">
+            <Overload retVal="obsidian">
+                <Param name="val: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_str_char_at" func="yes">
+            <Overload retVal="stone">
+                <Param name="s: obsidian" />
+                <Param name="idx: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_str_contains" func="yes">
+            <Overload retVal="bool">
+                <Param name="s: obsidian" />
+                <Param name="sub: obsidian" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_str_eq" func="yes">
+            <Overload retVal="bool">
+                <Param name="a: obsidian" />
+                <Param name="b: obsidian" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_str_len" func="yes">
+            <Overload retVal="stone">
+                <Param name="s: obsidian" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofs_str_substr" func="yes">
+            <Overload retVal="obsidian">
+                <Param name="s: obsidian" />
+                <Param name="start: stone" />
+                <Param name="len: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="ofswin.close" />
+        <KeyWord name="ofswin.is_open" />
+        <KeyWord name="ofswin.now_ms" />
+        <KeyWord name="ofswin.open" />
+        <KeyWord name="ofswin.poll" />
+        <KeyWord name="ofswin.present" />
+        <KeyWord name="ofswin.sleep_ms" />
+        <KeyWord name="plume" />
+        <KeyWord name="quake" />
+        <KeyWord name="quartz" />
+        <KeyWord name="return" />
+        <KeyWord name="rift" />
+        <KeyWord name="rune" />
+        <KeyWord name="seal" />
+        <KeyWord name="seismic" />
+        <KeyWord name="settle" />
+        <KeyWord name="shard" />
+        <KeyWord name="shatter" />
+        <KeyWord name="stone" />
+        <KeyWord name="strata" />
+        <KeyWord name="stratum" />
+        <KeyWord name="tectonic" />
+        <KeyWord name="throw" />
+        <KeyWord name="tremor" />
+        <KeyWord name="true" />
+        <KeyWord name="u16" />
+        <KeyWord name="u32" />
+        <KeyWord name="u64" />
+        <KeyWord name="u8" />
+        <KeyWord name="vein" />
+        <KeyWord name="void" />
+        <KeyWord name="wav.free" func="yes">
+            <Overload retVal="void">
+                <Param name="id: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="wav.from_pcm" func="yes">
+            <Overload retVal="stone">
+                <Param name="p: stone" />
+                <Param name="frames: stone" />
+                <Param name="ch: stone" />
+                <Param name="rate: stone" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="wav.load" func="yes">
+            <Overload retVal="stone">
+                <Param name="path: obsidian" />
+            </Overload>
+        </KeyWord>
+        <KeyWord name="while" />
+    </AutoComplete>
+</NotepadPlus>
